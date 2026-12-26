@@ -49,7 +49,6 @@ SECRET = os.environ.get("CONTACT_SECRET", "")
 SOURCES = {
     "portal": "AVRG",
     "water": "Water Resources Monitor",
-    "wiki": "AVRG Wiki",
 }
 
 EMAIL_RE = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
@@ -188,8 +187,6 @@ PAGE = """<!doctype html>
 BACK_LINKS = {
     "water": ' · <a class="text-info text-decoration-none" '
              'href="https://water.av-research-group.net/">Back to the Water Resources Monitor</a>',
-    "wiki": ' · <a class="text-info text-decoration-none" '
-            'href="https://wiki.av-research-group.net/">Back to the wiki</a>',
     "portal": "",
 }
 

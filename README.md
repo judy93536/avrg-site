@@ -1,7 +1,7 @@
 # avrg-site — Antelope Valley Research Group portal and contact form
 
 Serves `https://av-research-group.net` from the Lightsail instance (35.167.33.45),
-alongside the water site (`water.*`) and Wiki.js (`wiki.*`), which live elsewhere.
+alongside the water site (`water.*`) and the Roman viewers (`roman.*`), which live elsewhere.
 
 ```
 portal/index.html   the static landing page (nginx root /var/www/av-research-group)
@@ -13,7 +13,7 @@ deploy/             systemd unit, nginx snippets, .env template
 
 ## Contact form
 
-- `GET /contact/?from=water|wiki|portal` renders the form; `from` only selects
+- `GET /contact/?from=water|portal` renders the form; `from` only selects
   the label in the email subject and the "back" link.
 - `POST /contact/` validates and sends one email: From
   `contact@av-research-group.net`, To `info@av-research-group.net`, Reply-To the

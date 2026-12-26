@@ -144,8 +144,8 @@ class ContactTests(unittest.TestCase):
 
     def test_other_paths_and_methods(self):
         self.assertEqual(call(path="/other")["status"], "404 Not Found")
-        self.assertEqual(call(path="/contact", query="from=wiki")["headers"]["Location"],
-                         "/contact/?from=wiki")
+        self.assertEqual(call(path="/contact", query="from=water")["headers"]["Location"],
+                         "/contact/?from=water")
         self.assertEqual(call("PUT")["status"], "405 Method Not Allowed")
 
     def test_missing_secret_refuses(self):
